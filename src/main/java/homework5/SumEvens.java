@@ -1,5 +1,9 @@
 package homework5;
 
+/**
+ * @author iajaniashvili
+ */
+
 public class SumEvens {
     public static int sumEvens(int from, int to) {
 
