@@ -1,5 +1,9 @@
 package homework5;
 
+/**
+ * @author iajaniashvili
+ */
+
 public class NumberClassifier {
     public static String classify(int n) {
 
