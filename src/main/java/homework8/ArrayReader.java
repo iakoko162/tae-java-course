@@ -1,4 +1,7 @@
 package homework8;
+/**
+ * @author iajaniashvili
+ */
 
 public class ArrayReader {
     public static int readSafe(int[] arr, int index) {
