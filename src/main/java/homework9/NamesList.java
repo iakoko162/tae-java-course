@@ -1,4 +1,8 @@
-package homewprk9;
+package homework9;
+/**
+ * @author ia janiashvili
+ */
+
 import java.util.ArrayList;
 
 

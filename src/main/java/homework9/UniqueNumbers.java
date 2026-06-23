@@ -1,4 +1,7 @@
 package homework9;
+/**
+ * @authot ia janiashvili
+ */
 
 
 import java.util.HashSet;

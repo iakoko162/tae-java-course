@@ -78,5 +78,5 @@ public class NumberStats {
 
         System.out.println("Average: " + average(numbers));
 
-    }git add src/main/java/homework9/
+    }
 }
